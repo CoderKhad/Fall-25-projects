@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Weather Viewer</string>
+    <string name="prompt_city">Enter City, Country</string>
+    <string name="hint_city">e.g. New York, US</string>
+    <string name="action_search">Search</string>
+    <string name="no_data">No weather data found</string>
+</resources>
